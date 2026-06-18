@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"little-shop-of-hip-hop-dev","runtimeExecutable":"npm","runtimeArgs":["run","dev","--","-H","0.0.0.0","-p","3074"],"port":3074}]}
